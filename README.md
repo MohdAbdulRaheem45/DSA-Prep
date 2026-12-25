@@ -2,6 +2,7 @@
 
 This repository contains my **Data Structures & Algorithms (DSA)** practice, organized topic-wise with notes and implementations.  
 It is designed for **placement preparation, problem-solving, and interview readiness**.
+Practicing DSA consistently for placements.
 
 ---
 
